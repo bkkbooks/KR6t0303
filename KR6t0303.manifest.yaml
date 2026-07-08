@@ -1,0 +1,63 @@
+canonical_identifier: bkk:krp/KR6t0303/v1
+canonical_location: https://kanripo.org/bkk/KR6t0303/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0303_001.yaml, hash: 'sha256:99f64c41a6c549e66850aacddfe8244bd8d39cfcfd923cb003ba921c3bf47d50'}
+  - {seq: 2, filename: KR6t0303_002.yaml, hash: 'sha256:5c8c55b467d5474fa6b88a91184f8451e0ac72fa36ef8940e432582162b89842'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0303_001.markers.yaml, hash: 'sha256:51bd689c0e2569e270cfe14efcca1ff6416acf455aed700b6e085196fa74d1f4'}
+  - {seq: 2, role: markers, filename: assets/KR6t0303_002.markers.yaml, hash: 'sha256:ea75cdab14f87401f33dfc72361bf1a7cda07ce67c39a5de943d8f7c64095ea7'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 636
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 15900
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6t0303_T_002-0559b21.h.2
+    span:
+    - body
+    - 0
+    - 15900
+  label: 獨菴獨語
+  type: section
+  level: 2
+metadata:
+  title: 獨菴獨語
+  identifiers:
+    krp: KR6t0303
+    canon: T
+    vol: '82'
+    'no': '2597'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0303.xml
+  edition:
+    short: bkk
+hash: sha256:9bfd3aeb446a724e5f4112adc6224f7bc55bd5afff32d1f3a03c27f729ab2561
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T
